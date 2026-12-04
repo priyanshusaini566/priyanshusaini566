@@ -69,7 +69,7 @@ class Priyanshu:
 * 🤖 Exploring **Agentic AI and AI-powered workflows**
 * 📊 Learning how to turn raw data into meaningful insights
 * 🧠 Practicing **DSA & problem solving**
-* 💻 Building practical projects instead of just following tutorials
+* 💻 Building practical projects instead of just following tutorial
 * 🎯 Preparing for **Data Scientist / AI-ML opportunities**
 
 ---
