@@ -47,7 +47,6 @@ class Priyanshu:
         "Data Science",
         "Machine Learning",
         "Deep Learning",
-        "Generative AI",
         "Problem Solving"
     ]
 
